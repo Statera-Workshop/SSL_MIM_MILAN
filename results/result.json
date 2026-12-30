@@ -1,0 +1,17 @@
+{
+ "name": "sslb_milan",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8904,
+ "chance": 0.5308,
+ "first10_loss": 0.53496,
+ "last10_loss": 0.21302,
+ "gpu_h": 0.017,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:20",
+ "notes": "MILAN (Hou et al. 2022): MAE-style encoder on 25 % visible patches chosen by semantic-aware sampling (teacher feature norm as saliency, kept with probability ~ saliency), prompting decoder (frozen encoder outputs as prompts, mask tokens updated), target = normalised teacher features, cosine loss; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
